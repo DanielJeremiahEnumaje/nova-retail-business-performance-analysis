@@ -80,7 +80,7 @@ The dimension tables provide descriptive attributes for analysing the sales tran
 
 ### Data Model Screenshot
 
-![NovaRetail Data Model](Screenshots/data-model-findings.png)
+![NovaRetail Data Model](Screenshots/Data-Model-Findings.png.png)
 
 ## 📈 6. Dashboard Development and Analysis
 
@@ -104,7 +104,7 @@ This page provides a high-level overview of business performance.
 
 **Business purpose:** To provide management with a consolidated view of business performance and identify important revenue and profitability trends.
 
-![Executive Overview Dashboard](Screenshots/executive-overview.png)
+![Executive Overview Dashboard](Screenshots/executive-overview.png.png)
 
 ### Page 2: Profitability & Fulfillment
 
@@ -119,7 +119,7 @@ This page investigates product profitability and operational performance.
 
 **Business purpose:** To understand how product performance, discounting and fulfillment operations influence overall business performance.
 
-![Profitability and Fulfillment Dashboard](Screenshots/profitability-fulfillment.png)
+![Profitability and Fulfillment Dashboard](Screenshots/Profitability-Fulfillment.png.png)
 
 ### Page 3: Data Model & Findings
 
